@@ -1,0 +1,1 @@
+[FAQs](https://github.com/ncbi-nlp/BioSentVec/wiki/FAQs)
