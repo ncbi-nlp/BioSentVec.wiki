@@ -23,11 +23,11 @@ emb = model.embed_sentence("once upon a time .")
 embs = model.embed_sentences(["first sentence .", "another sentence"])
 ```
 
-### Where can I find the code to preprocess the text?**
+### Where can I find the code to preprocess the text?
 
 The preprocessing methods can be found in the [`src`](https://github.com/ncbi-nlp/BioSentVec/tree/master/src) folder. In general, the text was first tokenized using NLTK and then lowercased.
 
-### Where can I find the code to generate the models?**
+### Where can I find the code to generate the models?
 
 The bash scripts can be found in the [`src`](https://github.com/ncbi-nlp/BioSentVec/tree/master/src) folder.
 
