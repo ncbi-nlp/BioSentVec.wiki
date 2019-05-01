@@ -17,7 +17,7 @@ To use [BioWordVec model](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/BioSentVec/B
 ```python
 from gensim.models import FastText
 model = FastText.load_fasttext_format(filename)
-'''
+```
 The BioWordVec is built upon [sent2vec](https://github.com/epfml/sent2vec). To infer sentence embeddings, please see the `Directly from python` section. The following example is copied from their website,
 
 ```python
