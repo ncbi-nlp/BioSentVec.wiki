@@ -6,13 +6,18 @@ Unfortunately, we cannot provide the corpora due to the copyrights. The PubMed a
 
 ### How to use the BioWordVec and BioSentVec model?
 
-The BioWordVec is in the binary word2vec C format. One way to read the model is using [`gensim`](https://radimrehurek.com/gensim/models/word2vec.html). The following example is copied from their website,
+The BioWordVec is in the binary word2vec C format. One way to read the model is using [`gensim`](https://radimrehurek.com/gensim/models/word2vec.html). The following example is copied from their website.
 
+To use [BioWordVec vector](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/BioSentVec/BioWordVec_PubMed_MIMICIII_d200.vec.bin): 
 ```python
 from gensim.models import KeyedVectors
 model = KeyedVectors.load_word2vec_format(filename, binary=True)
 ```
- 
+To use [BioWordVec model](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/BioSentVec/BioWordVec_PubMed_MIMICIII_d200.bin):
+```python
+from gensim.models import FastText
+model = FastText.load_fasttext_format(filename)
+'''
 The BioWordVec is built upon [sent2vec](https://github.com/epfml/sent2vec). To infer sentence embeddings, please see the `Directly from python` section. The following example is copied from their website,
 
 ```python
