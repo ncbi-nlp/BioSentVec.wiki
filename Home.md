@@ -20,7 +20,7 @@ Based on a recent test on the speed, we recommend using fasttext library to load
 
 ```python
 import fasttext
-model = fasttext.load_model(file_path)
+model = fasttext.load_model(filename)
 ```
 Alternatively, you could use gensim:
 
