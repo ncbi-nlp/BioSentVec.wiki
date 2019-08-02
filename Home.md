@@ -18,7 +18,11 @@ To use [BioWordVec model](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/BioSentVec/B
 
 Based on a recent test on the speed, we recommend using fasttext library to load BioWordVec model:
 
-embedding = fasttext.load_model(file_path)
+```python
+import fasttext
+model = fasttext.load_model(file_path)
+```
+Alternatively, you could use gensim:
 
 ```python
 from gensim.models import FastText
