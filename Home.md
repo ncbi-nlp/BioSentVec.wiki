@@ -8,12 +8,18 @@ Unfortunately, we cannot provide the corpora due to the copyrights. The PubMed a
 
 The BioWordVec is in the binary word2vec C format. One way to read the model is using [`gensim`](https://radimrehurek.com/gensim/models/word2vec.html). The following example is copied from their website.
 
-To use [BioWordVec vector](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/BioSentVec/BioWordVec_PubMed_MIMICIII_d200.vec.bin): 
+To use [BioWordVec vector](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/BioSentVec/BioWordVec_PubMed_MIMICIII_d200.vec.bin):
+
 ```python
 from gensim.models import KeyedVectors
 model = KeyedVectors.load_word2vec_format(filename, binary=True)
 ```
 To use [BioWordVec model](https://ftp.ncbi.nlm.nih.gov/pub/lu/Suppl/BioSentVec/BioWordVec_PubMed_MIMICIII_d200.bin):
+
+Based on a recent test on the speed, we recommend using fasttext library to load BioWordVec model:
+
+embedding = fasttext.load_model(file_path)
+
 ```python
 from gensim.models import FastText
 model = FastText.load_fasttext_format(filename)
