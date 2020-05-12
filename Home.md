@@ -28,7 +28,7 @@ Alternatively, you could use gensim:
 from gensim.models import FastText
 model = FastText.load_fasttext_format(filename)
 ```
-The BioWordVec is built upon [sent2vec](https://github.com/epfml/sent2vec). To infer sentence embeddings, please see the `Directly from python` section. The following example is copied from their website,
+The BioSentVec is built upon [sent2vec](https://github.com/epfml/sent2vec). To infer sentence embeddings, please see the `Directly from python` section. The following example is copied from their website,
 
 ```python
 import sent2vec
